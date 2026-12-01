@@ -18,3 +18,4 @@
 - 2026-11-26 · ponytail the funding flow
 - 2026-11-27 · small fixes
 - 2026-11-29 · tidy the wallet list
+- 2026-11-30 · tidy the wallet list
