@@ -20,3 +20,4 @@
 - 2026-11-29 · tidy the wallet list
 - 2026-11-30 · tidy the wallet list
 - 2026-12-01 · cache the pair list
+- 2026-12-02 · small fixes
