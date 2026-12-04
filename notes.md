@@ -22,3 +22,4 @@
 - 2026-12-01 · cache the pair list
 - 2026-12-02 · small fixes
 - 2026-12-03 · sketch the next tool
+- 2026-12-04 · fix a typo
